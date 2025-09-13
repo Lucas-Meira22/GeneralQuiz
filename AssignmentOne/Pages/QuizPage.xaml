@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage 
+    x:Class="AssignmentOne.Pages.QuizPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Quiz">
+
+    <VerticalStackLayout Padding="20" Spacing="20">
+
+        <!-- Question text -->
+        <Label x:Name="QuestionLabel"
+               FontSize="22"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               TextColor="Black" />
+
+        <!-- Options as buttons -->
+        <CollectionView x:Name="OptionsList"
+                        SelectionMode="None">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Button Text="{Binding .}" 
+                            Clicked="OptionClicked"
+                            Margin="5"
+                            BackgroundColor="#E0E0E0"
+                            TextColor="Black"
+                            CornerRadius="12" />
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <!-- Next button -->
+        <Button Text="Next Question"
+                x:Name="NextButton"
+                Clicked="NextQuestion"
+                FontSize="18"
+                Margin="10,20,10,0"
+                BackgroundColor="#1976D2"
+                TextColor="White"
+                CornerRadius="15" />
+
+    </VerticalStackLayout>
+</ContentPage>

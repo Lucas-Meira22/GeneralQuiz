@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AssignmentOne.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Label 
+                Text="QUIZ TIME!"
+                FontSize="32"
+                HorizontalOptions="Center" 
+                SemanticProperties.HeadingLevel="Level1"/>
+            <Label
+                Text="General"
+                FontSize="24"
+                HorizontalOptions="Center"
+                SemanticProperties.HeadingLevel="Level2"/>
+            <Button
+                x:Name="startButton"
+                Text="Start Quiz"
+                FontSize="18"
+                HorizontalOptions="Center"
+                Clicked="StartButton_Clicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
